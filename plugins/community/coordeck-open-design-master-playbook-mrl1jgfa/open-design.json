@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "coordeck-open-design-master-playbook-mrl1jgfa",
+  "title": "CoorDeck Open Design Master Playbook",
+  "version": "0.1.0",
+  "description": "This document is the authoritative design instruction set for generating, revising, and reviewing CoorDeck product UI with Open Design and Claude.",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
